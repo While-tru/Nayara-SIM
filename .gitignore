@@ -31,8 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
-application_local.yml
-.DS_Store
 target/ # Maven build folder
 application_local.yml
 .DS_Store
