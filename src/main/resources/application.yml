@@ -3,8 +3,8 @@ spring:
     name: employeeportal
   datasource:
     url: jdbc:mysql://localhost:3306/employee_portal
-    username: root
-    password: vinod123#
+    username: (your_username_here)
+    password: (your_password_here)
   jpa:
     hibernate:
       ddl-auto: none
